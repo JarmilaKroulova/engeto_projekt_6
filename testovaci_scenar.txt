@@ -1,0 +1,77 @@
+Testovací plán pro skript test_grizly.py
+________________________________________
+
+Popis projektu:
+Automatizované end-to-end testy webové aplikace pomocí Playwright.
+Testy ověřují správnou funkčnost a chování webu podle požadavků.
+
+Cíle testování:
+- Ověřit, že všechny uživatelské scénáře fungují správně
+
+Rozsah testování:
+- Automatizované E2E testy spouštěné v rámci projektu
+- Testy běží v reálném prostředí
+- Netestuje se vizuální design detailně (vizuální testování není součástí)
+
+Testovací strategie:
+- Použití Playwright test runneru
+- Testy psané v Pythonu
+- Před každým testem vytvoření potřebných testovacích dat (anonymní okno prohlížeče)
+- Po testech úklid (uzavření prohlížeče)
+- Testy jsou samostatné a nezávislé
+
+Testovací prostředí:
+- OS: Windows 
+- Prohlížeč: Chromium
+- Rychlost internetu v době testování: stahování - 22,55Mb/s  odesílání 6,53Mb/s
+- Nástroj: Playwright, Pytest (pro spouštění)
+
+Seznam testovaných funkcí a případů:
+
+Testovaný scénář                                                                
+------------------------------------------------------------------------------------------
+TC1 – Kontrola titulku stránky                                                                             
+TC2 – Odmítnutí vyskakovacích oken (cookies)                                            
+TC3 – Otevření navigačního podmenu                                                      
+TC4 – Vyplnění formulářových vstupů  
+TC5 – Navigace na Facebook stránku  
+
+Příklad testovacích scénářů:
+
+TC1 – Otevření stránky
+  - Nalezení titulku stránky
+  - Ověření, že se titulek shoduje
+
+TC2 – Otevření stránky
+  - Nalezení lokátoru tlačítka a kliknutí na něj
+  - Ověření, že vyskakovací okno zmizelo
+
+TC3 – Otevření stránky
+  - Nalezení lokátoru menu a kliknutí na něj
+  - Nalezení lokátoru podmenu a kliknutí na něj
+  - Ověření, že se zobrazilo podmenu
+
+TC4 – Otevření stránky
+  - Nalezení lokátoru vstupního okna
+  - Vyplnění okna
+  - Stisknutí klávesy "Enter"
+  - Ověření, že se url změnilo
+
+TC5 – Otevření stránky
+  - Nalezení lokátoru odkazu a kliknutí na něj
+  - Ověření, že se url změnilo
+
+Spuštění testů:
+
+V terminálu spusťte:
+
+pytest test_grizly.py
+
+
+Výsledky se zobrazí v terminálu.
+
+Úklid testovacího prostředí:
+
+Testy automaticky:
+- zavřou okna prohlížečů po dokončení
+- nezanechávají po sobě vedlejší efekty

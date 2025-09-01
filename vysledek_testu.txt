@@ -1,0 +1,20 @@
+================================================================================
+Testovací report – Grizly.cz
+Datum: 01.09.2025
+Tester: Jarmila Kroulová
+
+Počet spuštěných testů: 5
+Úspěšné testy: 5
+Neúspěšné testy: 0
+Chyby při testování: 0
+Přeskočené testy: 0
+
+Celkový výsledek: ✅ VŠE PROBĚHLO ÚSPĚŠNĚ
+
+Podrobný výpis výsledků jednotlivých testů:
+  - test_grizly.py::test_titulek[chromium] - ✅ ÚSPĚŠNÝ
+  - test_grizly.py::test_odmitnuti_vyskakovacich_oken[chromium] - ✅ ÚSPĚŠNÝ
+  - test_grizly.py::test_otevreni_podmenu[chromium] - ✅ ÚSPĚŠNÝ
+  - test_grizly.py::test_vyplneni_vstupu[chromium] - ✅ ÚSPĚŠNÝ
+  - test_grizly.py::test_grizly_facebook[chromium] - ✅ ÚSPĚŠNÝ
+================================================================================
